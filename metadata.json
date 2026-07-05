@@ -1,0 +1,6 @@
+{
+  "name": "Premium School Website Demo",
+  "description": "Modern responsive school website template designed for Indian schools including CBSE, ICSE, State Board, and International Schools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
